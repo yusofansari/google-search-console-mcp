@@ -1,0 +1,18 @@
+# Example systemd unit. Assumes the repo is checked out at /opt/google-search-console-mcp with a
+# virtualenv in .venv and a .env file (see .env.example), running as user "mcp".
+# Install: sudo cp deploy/mcp-gscfull-public.service /etc/systemd/system/ && sudo systemctl enable --now mcp-gscfull-public
+[Unit]
+Description=Google Search Console MCP server, full access (/mcp/gsc-full, port 8103)
+After=network.target
+
+[Service]
+Type=simple
+User=mcp
+WorkingDirectory=/opt/google-search-console-mcp
+EnvironmentFile=/opt/google-search-console-mcp/.env
+ExecStart=/opt/google-search-console-mcp/.venv/bin/python gsc_full/run.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
