@@ -15,10 +15,11 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.environ["MCP_TRANSPORT"] = "stdio"
 
-from shared import annotations  # noqa: E402
+from shared import annotations, tool_design  # noqa: E402
 
 import gsc.server as server  # noqa: E402
 
+tool_design.apply(server.mcp, "gsc")   # consolidated tools, parameter docs, descriptions
 annotations.apply(server.mcp, "gsc")   # title + read/write hints on every tool
 
 

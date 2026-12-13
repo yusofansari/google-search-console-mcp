@@ -12,7 +12,7 @@ from shared.database import init_db
 from shared.google_oauth_provider import GoogleOAuthProvider
 from shared.callback_handler import handle_google_callback
 from shared.optional import load
-from shared import annotations
+from shared import annotations, tool_design
 from shared.asgi_wrapper import create_app
 from shared.tool_logging import create_logging_middleware
 
@@ -37,6 +37,7 @@ if help_tool:
 # install_gsc is a no-op unless AI_VISIBILITY_ENABLED=1; its wrapper already adds the reconnect line
 if not (ai_visibility and ai_visibility.install_gsc(server.mcp)) and reconnect_nudge:
     reconnect_nudge.install(server.mcp)
+tool_design.apply(server.mcp, SERVICE)   # consolidated tools, parameter docs, descriptions
 annotations.apply(server.mcp, SERVICE)   # last: title + read/write hints on every tool
 
 from mcp.server.auth.settings import AuthSettings, ClientRegistrationOptions

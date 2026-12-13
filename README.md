@@ -6,8 +6,8 @@
 
 | Connector | One-click install |
 |---|---|
-| **Read-only** (`/mcp/gsc`, 45 tools) | [![Add to Claude](https://img.shields.io/badge/Claude-Add_connector-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SaveYourClicks%20Search%20Console&connectorUrl=https%3A%2F%2Fsaveyourclicks.com%2Fmcp%2Fgsc%3Fvia%3Dgithub) [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=saveyourclicks-gsc&config=eyJ1cmwiOiJodHRwczovL3NhdmV5b3VyY2xpY2tzLmNvbS9tY3AvZ3NjP3ZpYT1naXRodWIifQ%3D%3D) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=for-the-badge)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522saveyourclicks-gsc%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsaveyourclicks.com%252Fmcp%252Fgsc%253Fvia%253Dgithub%2522%257D) [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Server-24bfa5?style=for-the-badge)](https://vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522saveyourclicks-gsc%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsaveyourclicks.com%252Fmcp%252Fgsc%253Fvia%253Dgithub%2522%257D) |
-| **Full access** (`/mcp/gsc-full`, 47 tools) | [![Add to Claude](https://img.shields.io/badge/Claude-Add_connector-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SaveYourClicks%20Search%20Console%20%28full%29&connectorUrl=https%3A%2F%2Fsaveyourclicks.com%2Fmcp%2Fgsc-full%3Fvia%3Dgithub) [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=saveyourclicks-gsc-full&config=eyJ1cmwiOiJodHRwczovL3NhdmV5b3VyY2xpY2tzLmNvbS9tY3AvZ3NjLWZ1bGw/dmlhPWdpdGh1YiJ9) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=for-the-badge)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522saveyourclicks-gsc-full%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsaveyourclicks.com%252Fmcp%252Fgsc-full%253Fvia%253Dgithub%2522%257D) [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Server-24bfa5?style=for-the-badge)](https://vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522saveyourclicks-gsc-full%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsaveyourclicks.com%252Fmcp%252Fgsc-full%253Fvia%253Dgithub%2522%257D) |
+| **Read-only** (`/mcp/gsc`, 36 tools) | [![Add to Claude](https://img.shields.io/badge/Claude-Add_connector-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SaveYourClicks%20Search%20Console&connectorUrl=https%3A%2F%2Fsaveyourclicks.com%2Fmcp%2Fgsc%3Fvia%3Dgithub) [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=saveyourclicks-gsc&config=eyJ1cmwiOiJodHRwczovL3NhdmV5b3VyY2xpY2tzLmNvbS9tY3AvZ3NjP3ZpYT1naXRodWIifQ%3D%3D) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=for-the-badge)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522saveyourclicks-gsc%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsaveyourclicks.com%252Fmcp%252Fgsc%253Fvia%253Dgithub%2522%257D) [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Server-24bfa5?style=for-the-badge)](https://vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522saveyourclicks-gsc%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsaveyourclicks.com%252Fmcp%252Fgsc%253Fvia%253Dgithub%2522%257D) |
+| **Full access** (`/mcp/gsc-full`, 38 tools) | [![Add to Claude](https://img.shields.io/badge/Claude-Add_connector-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SaveYourClicks%20Search%20Console%20%28full%29&connectorUrl=https%3A%2F%2Fsaveyourclicks.com%2Fmcp%2Fgsc-full%3Fvia%3Dgithub) [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=saveyourclicks-gsc-full&config=eyJ1cmwiOiJodHRwczovL3NhdmV5b3VyY2xpY2tzLmNvbS9tY3AvZ3NjLWZ1bGw/dmlhPWdpdGh1YiJ9) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=for-the-badge)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522saveyourclicks-gsc-full%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsaveyourclicks.com%252Fmcp%252Fgsc-full%253Fvia%253Dgithub%2522%257D) [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Server-24bfa5?style=for-the-badge)](https://vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522saveyourclicks-gsc-full%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsaveyourclicks.com%252Fmcp%252Fgsc-full%253Fvia%253Dgithub%2522%257D) |
 
 Ask *"which queries lost clicks last month?"*, *"how much traffic do I get from AI Overviews?"* or *"which of my top pages are not indexed?"* and get answers straight from your own Search Console data. No dashboards, no CSV exports, no API keys.
 
@@ -44,8 +44,8 @@ Pick a connector and paste its URL into your AI client:
 
 | Connector | URL | Google scope | Tools (hosted) |
 |---|---|---|---|
-| Search Console, **read-only** | `https://saveyourclicks.com/mcp/gsc?via=github` | `webmasters.readonly` | 45 (all read) |
-| Search Console, **full access** | `https://saveyourclicks.com/mcp/gsc-full?via=github` | `webmasters` | 47 (43 read, 4 write) |
+| Search Console, **read-only** | `https://saveyourclicks.com/mcp/gsc?via=github` | `webmasters.readonly` | 36 (all read) |
+| Search Console, **full access** | `https://saveyourclicks.com/mcp/gsc-full?via=github` | `webmasters` | 38 (34 read, 4 write) |
 
 Start with read-only if you only want reports. Choose full access if you also want to submit or remove sitemaps and add or remove properties from chat. You can add both.
 
@@ -216,6 +216,8 @@ The full-access connector has every tool below. The read-only connector has the 
 
 Every tool carries a human title and MCP annotations (`readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`), so clients such as Claude and ChatGPT can tell read tools from write tools and ask you before a write.
 
+Reports that differ only in one breakdown are single tools with a selector parameter: `get_performance_breakdown` (`dimension`), `get_search_type_performance` (`search_type`) and `get_query_changes` (`change`). The former one-dimension tools (`get_performance_by_country`, `get_performance_by_device`, `get_performance_by_search_appearance`, `get_country_device_matrix`, `get_image_search_performance`, `get_video_search_performance`, `get_google_news_performance`, `get_discover_performance`, `get_top_growing_queries`, `get_top_declining_queries`, `get_new_queries`, `get_lost_queries`) are no longer listed but still answer when called by name, with the same output.
+
 **Core / generic**
 
 | Tool | Title | What it does | Access |
@@ -256,20 +258,14 @@ Every tool carries a human title and MCP annotations (`readOnlyHint`, `destructi
 
 | Tool | Title | What it does | Access |
 |---|---|---|---|
-| `get_performance_by_country` | Get Performance by Country | Performance by country | read |
-| `get_performance_by_device` | Get Performance by Device | Performance on desktop, mobile and tablet | read |
-| `get_performance_by_search_appearance` | Get Performance by Search Appearance | Performance by search appearance type (rich results and other features) | read |
-| `get_country_device_matrix` | Get Country and Device Matrix | Every country and device combination | read |
+| `get_performance_breakdown` | Get Performance Breakdown | Clicks, impressions, CTR and position by one `dimension`: country, device, search appearance, or country x device | read |
 
 **Search type specific**
 
 | Tool | Title | What it does | Access |
 |---|---|---|---|
-| `get_discover_performance` | Get Discover Performance | Google Discover performance by page | read |
 | `get_discover_trend` | Get Discover Trend | Daily Google Discover trend | read |
-| `get_google_news_performance` | Get Google News Performance | Google News performance by page | read |
-| `get_image_search_performance` | Get Image Search Performance | Image search performance by query | read |
-| `get_video_search_performance` | Get Video Search Performance | Video search performance by query | read |
+| `get_search_type_performance` | Get Search Type Performance | Performance in Google Images or video results (rows by query) or in Google News or Discover (rows by page); `search_type` = image, video, google_news, discover | read |
 
 **Advanced analysis**
 
@@ -278,10 +274,7 @@ Every tool carries a human title and MCP annotations (`readOnlyHint`, `destructi
 | `get_query_page_matrix` | Get Query and Page Matrix | Query and page pairs, for finding keyword cannibalization | read |
 | `get_position_distribution` | Get Position Distribution | How many queries rank in each position bucket | read |
 | `get_ctr_by_position` | Get CTR by Position | Your actual CTR at each position against expected rates | read |
-| `get_top_growing_queries` | Get Top Growing Queries | Queries that grew the most against the previous period | read |
-| `get_top_declining_queries` | Get Top Declining Queries | Queries that dropped the most against the previous period | read |
-| `get_new_queries` | Get New Queries | Queries that appeared in this period and not in the previous one | read |
-| `get_lost_queries` | Get Lost Queries | Queries that were there in the previous period and are gone now | read |
+| `get_query_changes` | Get Query Changes | Queries against the previous period; `change` = growing, declining, new or lost | read |
 
 **URL inspection**
 
@@ -330,7 +323,7 @@ On the read-only connector, `submit_sitemap` (title "Submit Sitemap (Search Cons
 | `check_ai_visibility` | Check AI Visibility (ChatGPT) | The [free AI visibility check](#free-ai-visibility-check-hosted-connector): mention rate, position, citations, competitors and sources in ChatGPT answers | read |
 | `get_professional_help` | Get Professional Help | Contact options for hands-on SEO help; used only when you ask for it | read |
 
-**Counts:** hosted read-only 45 (41 data tools, 2 sitemap link tools, 2 extras); hosted full access 47 (43 read, 4 write). This repository: read-only server 43, full-access server 45 (41 read, 4 write).
+**Counts:** hosted read-only 36 (32 data tools, 2 sitemap link tools, 2 extras); hosted full access 38 (34 read, 4 write). This repository: read-only server 34, full-access server 36 (32 read, 4 write).
 
 ## Write tools and safety (full access)
 
@@ -363,8 +356,8 @@ Guards on top of that:
 |---|---|---|
 | Setup | Paste a URL, sign in with Google | Your own Google Cloud project, OAuth client and HTTPS server |
 | Cost | Free | Free (MIT); you pay for your own hosting |
-| Read-only connector | 45 tools | 43 tools |
-| Full-access connector | 47 tools (43 read, 4 write) | 45 tools (41 read, 4 write) |
+| Read-only connector | 36 tools | 34 tools |
+| Full-access connector | 38 tools (34 read, 4 write) | 36 tools (32 read, 4 write) |
 | Free AI visibility check (`check_ai_visibility`) | Yes | No |
 | `get_professional_help` | Yes | No |
 | AI features data, URL inspection, SEO workflows | Yes | Yes |
@@ -434,7 +427,7 @@ tests/        annotation checks
 
 ## Run locally over stdio (Docker or Python)
 
-For MCP clients that start a local process instead of connecting to a URL. This mode has no OAuth server and no web host: it uses one Google account, given as a refresh token. Without any Google settings the server still starts and lists its 43 tools, so you can inspect it first.
+For MCP clients that start a local process instead of connecting to a URL. This mode has no OAuth server and no web host: it uses one Google account, given as a refresh token. Without any Google settings the server still starts and lists its 34 tools, so you can inspect it first.
 
 ```bash
 docker build -t gsc-mcp .
@@ -505,8 +498,8 @@ Remove the connector in your AI client and revoke access at [Google Account perm
 
 ## Related servers
 
-- [**google-analytics-mcp**](https://github.com/yusofansari/google-analytics-mcp): Google Analytics 4 MCP server. Hosted connector `https://saveyourclicks.com/mcp/ga4?via=github` (46 tools, read-only).
-- [**google-ads-mcp**](https://github.com/yusofansari/google-ads-mcp): Google Ads MCP server with guarded writes and manager (MCC) accounts. Hosted connector `https://saveyourclicks.com/mcp/gads?via=github` (62 tools).
+- [**google-analytics-mcp**](https://github.com/yusofansari/google-analytics-mcp): Google Analytics 4 MCP server. Hosted connector `https://saveyourclicks.com/mcp/ga4?via=github` (27 tools, read-only).
+- [**google-ads-mcp**](https://github.com/yusofansari/google-ads-mcp): Google Ads MCP server with guarded writes and manager (MCC) accounts. Hosted connector `https://saveyourclicks.com/mcp/gads?via=github` (49 tools).
 
 ## License
 

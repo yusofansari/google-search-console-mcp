@@ -13,7 +13,7 @@ from shared.database import init_db
 from shared.google_oauth_provider import GoogleOAuthProvider
 from shared.callback_handler import handle_google_callback
 from shared.optional import load
-from shared import annotations
+from shared import annotations, tool_design
 from shared.asgi_wrapper import create_app
 from shared.tool_logging import create_logging_middleware
 
@@ -40,6 +40,7 @@ if help_tool:
 if ai_visibility:
     ai_visibility.install(server.mcp, "gsc-full")   # no-op unless AI_VISIBILITY_ENABLED=1
 writes.register(server.mcp, server._service)     # after help/AI tools: annotates the rest read-only
+tool_design.apply(server.mcp, SERVICE)   # consolidated tools, parameter docs, descriptions
 annotations.apply(server.mcp, SERVICE)   # last: title + read/write hints on every tool
 
 from mcp.server.auth.settings import AuthSettings, ClientRegistrationOptions
