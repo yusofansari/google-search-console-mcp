@@ -473,7 +473,7 @@ Yes. The hosted connectors and the AI visibility check cost nothing, and the cod
 Read-only covers every report, URL inspection and the AI features data. Add full access only if you want to submit or remove sitemaps and add or remove properties from chat. Every write needs your yes after a preview.
 
 **Does Google show an "unverified app" screen?**
-Not for the Search Console connectors: their scopes are not sensitive. The Google Ads connector does not show it either: Google has verified its `adwords` scope. The Google Analytics connector shows Google's unverified-app screen until Google's review of its scope is finished; there, choose **Advanced**, then continue to SaveYourClicks.
+Not for the Search Console connectors: their scopes are not sensitive. The Google Ads connector and the read-only Google Analytics connector do not show it either: Google has verified their scopes. Only the full-access Google Analytics connector still shows it, until Google finishes reviewing its `analytics.edit` scope; there, choose **Advanced**, then **Go to saveyourclicks.com**.
 
 **Is my data stored?**
 No Search Console data is stored. Only OAuth tokens, your account email, a log of tool names and arguments, and change records for write tools are kept. See [Privacy and security](#privacy-and-security).
